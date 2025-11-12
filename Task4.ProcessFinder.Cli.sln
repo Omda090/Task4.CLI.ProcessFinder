@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Task4.ProcessFinder.Cli", "Task4.ProcessFinder.Cli\Task4.ProcessFinder.Cli.csproj", "{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}.Debug|x64.ActiveCfg = Debug|x64
+		{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}.Debug|x64.Build.0 = Debug|x64
+		{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}.Release|x64.ActiveCfg = Release|x64
+		{DF13583C-B62A-4A26-B2F8-5315AA7A68E0}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8BA0D674-04C0-4DE4-9BE4-4F1A00FB6BC5}
+	EndGlobalSection
+EndGlobal
